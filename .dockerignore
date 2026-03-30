@@ -1,0 +1,23 @@
+# Ignore node_modules for cleaner binary compilation on Render
+node_modules
+npm-debug.log
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore Electron-specific build files
+dist
+release
+*.exe
+*.AppImage
+*.dmg
+
+# Ignore local storage/session files
+msa_profiles
+.env
+
+# Ignore git
+.git
+.gitignore
+.github
